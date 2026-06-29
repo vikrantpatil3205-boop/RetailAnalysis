@@ -28,3 +28,4 @@ pipeline {
     }
 }
 
+-- we added a new line to check if the pipeline is working fine
